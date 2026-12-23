@@ -6,105 +6,114 @@
 <meta name="theme-color" content="#090812">
 <title>A little surprise for you ♡</title>
 <style>
-  *{box-sizing:border-box}
-  :root{--pink:#ff9fcb;--rose:#ff6fae;--cream:#fff0f6}
-  body{
-    margin:0;min-height:100vh;overflow-x:hidden;color:var(--cream);
-    font-family:Georgia,"Times New Roman",serif;
-    background:radial-gradient(ellipse at 50% 0%,#30203d 0%,#15111f 42%,#080811 100%);
-  }
-  body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.25;
-    background-image:radial-gradient(1px 1px at 15% 20%,#fff 99%,transparent),
-    radial-gradient(1px 1px at 80% 30%,#ffd7eb 99%,transparent),
-    radial-gradient(1px 1px at 45% 75%,#fff 99%,transparent),
-    radial-gradient(1px 1px at 90% 85%,#fff 99%,transparent);
-    background-size:190px 190px,240px 240px,170px 170px,220px 220px}
-  .screen{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:26px 18px;position:relative}
-  .card{width:min(100%,440px);text-align:center;padding:34px 25px;border:1px solid #ffffff20;
-    border-radius:28px;background:linear-gradient(145deg,#ffffff0d,#ffffff05);
-    box-shadow:0 20px 70px #0008, inset 0 1px #ffffff12;backdrop-filter:blur(10px)}
-  .eyebrow{font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#e8b6d0}
-  h1{font-size:clamp(30px,8vw,43px);font-weight:normal;line-height:1.15;margin:16px 0;color:#ffe4f0}
-  .sub{font:14px/1.7 Arial,sans-serif;color:#d6c5d4}
-  .lock{font-size:38px;margin:18px 0 8px;filter:drop-shadow(0 0 16px #ff8ec0)}
-  input{width:100%;margin:20px 0 12px;padding:15px;border-radius:14px;border:1px solid #f5b5d433;
-    background:#080711aa;color:white;text-align:center;font-size:22px;letter-spacing:10px;outline:none}
-  input:focus{border-color:#ff9fcb}
-  button{border:0;border-radius:999px;padding:14px 25px;background:linear-gradient(110deg,#ffb2d3,#ed79ae);
-    color:#321526;font-weight:bold;font-size:14px;letter-spacing:.4px;cursor:pointer;box-shadow:0 8px 25px #ef72aa35}
-  button:active{transform:scale(.98)}
-  .error{height:18px;color:#ffb6d3;font:12px Arial,sans-serif}
-  #birthday{display:none}
-  .cake{font-size:62px;margin:14px 0 4px;filter:drop-shadow(0 0 18px #ff86bd)}
-  .wish{font-size:clamp(31px,8vw,42px);margin:12px 0 8px}
-  .divider{width:70px;height:1px;margin:23px auto;background:linear-gradient(90deg,transparent,#ffacd0,transparent)}
-  .letter{font:15px/1.9 Arial,sans-serif;color:#f0dce8;text-align:left;white-space:pre-line}
-  .sign{margin-top:24px;color:#ffb6d6;font-size:20px;font-style:italic}
-  .tiny{font:11px Arial,sans-serif;color:#ad9bab;margin-top:22px}
-  .heart{position:fixed;bottom:-30px;color:#ff9fc9;opacity:0;pointer-events:none;animation:floatUp 8s linear infinite}
-  @keyframes floatUp{0%{transform:translateY(0) rotate(0);opacity:0}12%{opacity:.6}90%{opacity:.45}100%{transform:translateY(-110vh) rotate(35deg);opacity:0}}
-  .glow{color:#ffb3d2;text-shadow:0 0 18px #ff6eaa70}
-  @media(min-width:600px){.card{padding:42px 38px}}
+*{box-sizing:border-box}
+:root{--pink:#ff9fcb;--cream:#fff0f6}
+body{margin:0;min-height:100vh;overflow-x:hidden;color:var(--cream);
+font-family:Georgia,"Times New Roman",serif;
+background:radial-gradient(ellipse at 50% 0%,#30203d 0%,#15111f 42%,#080811 100%)}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.25;
+background-image:radial-gradient(1px 1px at 15% 20%,#fff 99%,transparent),
+radial-gradient(1px 1px at 80% 30%,#ffd7eb 99%,transparent),
+radial-gradient(1px 1px at 45% 75%,#fff 99%,transparent),
+radial-gradient(1px 1px at 90% 85%,#fff 99%,transparent);background-size:190px 190px,240px 240px,170px 170px,220px 220px}
+.screen{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:26px 16px;position:relative}
+.card{width:min(100%,470px);text-align:center;padding:32px 22px;border:1px solid #ffffff20;border-radius:28px;
+background:linear-gradient(145deg,#ffffff0d,#ffffff05);box-shadow:0 20px 70px #0008,inset 0 1px #ffffff12;backdrop-filter:blur(10px)}
+.eyebrow{font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#e8b6d0}
+h1{font-size:clamp(30px,8vw,43px);font-weight:normal;line-height:1.15;margin:16px 0;color:#ffe4f0}
+.sub{font:14px/1.7 Arial,sans-serif;color:#d6c5d4}
+.lock{font-size:38px;margin:18px 0 8px;filter:drop-shadow(0 0 16px #ff8ec0)}
+input{width:100%;margin:20px 0 12px;padding:15px;border-radius:14px;border:1px solid #f5b5d433;background:#080711aa;color:white;text-align:center;font-size:22px;letter-spacing:10px;outline:none}
+input:focus{border-color:#ff9fcb}
+button{border:0;border-radius:999px;padding:13px 22px;background:linear-gradient(110deg,#ffb2d3,#ed79ae);color:#321526;font-weight:bold;font-size:14px;cursor:pointer;box-shadow:0 8px 25px #ef72aa35}
+button:active{transform:scale(.98)}
+.error{height:18px;color:#ffb6d3;font:12px Arial,sans-serif}
+#birthday{display:none}
+.cake{font-size:58px;margin:14px 0 4px;filter:drop-shadow(0 0 18px #ff86bd)}
+.wish{font-size:clamp(31px,8vw,42px);margin:12px 0 8px}
+.divider{width:70px;height:1px;margin:23px auto;background:linear-gradient(90deg,transparent,#ffacd0,transparent)}
+.glow{color:#ffb3d2;text-shadow:0 0 18px #ff6eaa70}
+.letter{font:14.5px/1.9 Arial,sans-serif;color:#f0dce8;text-align:left;white-space:pre-line}
+.sign{margin-top:24px;color:#ffb6d6;font-size:20px;font-style:italic}
+.tiny{font:11px Arial,sans-serif;color:#ad9bab;margin-top:20px}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:24px 0 8px}
+.photo{margin:0;padding:8px 8px 13px;background:#f7e8ed;border-radius:5px;box-shadow:0 10px 25px #0007;transform:rotate(-2deg);transition:transform .25s}
+.photo:nth-child(2){transform:rotate(2deg);margin-top:18px}
+.photo:nth-child(3){grid-column:1/-1;width:72%;justify-self:center;transform:rotate(-1deg);margin-top:2px}
+.photo img{display:block;width:100%;height:220px;object-fit:cover;border-radius:2px;filter:saturate(.96)}
+.photo:nth-child(3) img{height:260px;object-position:center 45%}
+.photo figcaption{color:#654657;font:italic 12px Georgia,serif;padding-top:9px}
+.music{margin:20px auto 0;padding:14px;border:1px solid #ffffff1c;border-radius:18px;background:#ffffff08}
+.music p{font:12px/1.6 Arial,sans-serif;color:#d6c5d4;margin:8px 0 12px}
+audio{width:100%;height:36px;filter:sepia(.2) saturate(.7)}
+.heart{position:fixed;bottom:-30px;color:#ff9fc9;opacity:0;pointer-events:none;animation:floatUp 8s linear infinite}
+@keyframes floatUp{0%{transform:translateY(0) rotate(0);opacity:0}12%{opacity:.6}90%{opacity:.45}100%{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+@media(min-width:600px){.card{padding:40px 34px}.photo img{height:250px}}
 </style>
 </head>
 <body>
 <div class="screen" id="gate">
-  <main class="card">
-    <div class="eyebrow">a little something, just for you</div>
-    <div class="lock">♡</div>
-    <h1>You've got a<br><span class="glow">secret surprise</span></h1>
-    <p class="sub">A tiny birthday world is waiting for you.<br>But first, a little password…</p>
-    <input id="pass" type="password" inputmode="numeric" maxlength="4" placeholder="••••" aria-label="Passkey">
-    <button onclick="unlock()">Unlock my surprise ♡</button>
-    <div class="error" id="error"></div>
-    <div class="tiny">hint: four special digits</div>
-  </main>
+ <main class="card">
+  <div class="eyebrow">a little something, just for you</div><div class="lock">♡</div>
+  <h1>You've got a<br><span class="glow">secret surprise</span></h1>
+  <p class="sub">A tiny birthday world is waiting for you.<br>But first, a little password…</p>
+  <input id="pass" type="password" inputmode="numeric" maxlength="4" placeholder="••••" aria-label="Passkey">
+  <button onclick="unlock()">Unlock my surprise ♡</button><div class="error" id="error"></div>
+  <div class="tiny">hint: four special digits</div>
+ </main>
 </div>
-
 <div class="screen" id="birthday">
-  <main class="card">
-    <div class="eyebrow">today is all about you</div>
-    <div class="cake">🎂</div>
-    <h1 class="wish">Happy Birthday,<br><span class="glow">my baby!</span> ♡</h1>
-    <p class="sub">I hope your day is as lovely as the happiness you bring into my life.</p>
-    <div class="divider"></div>
-    <div class="letter">My baby,
+ <main class="card">
+  <div class="eyebrow">today is all about you</div><div class="cake">🎂</div>
+  <h1 class="wish">Happy Birthday,<br><span class="glow">my baby!</span> ♡</h1>
+  <p class="sub">I hope your day is as lovely as the happiness you bring into my life.</p>
+  <div class="divider"></div>
+  <div class="eyebrow">little pieces of us</div>
+  <div class="gallery">
+   <figure class="photo"><img src="images/chai-memory.jpg" alt="Two cups of chai together"><figcaption>Little moments, big memories</figcaption></figure>
+   <figure class="photo"><img src="images/together-selfie.jpg" alt="A selfie together"><figcaption>My favourite kind of together</figcaption></figure>
+   <figure class="photo"><img src="images/mirror-memory.jpg" alt="A mirror photo together"><figcaption>Just us, making memories ♡</figcaption></figure>
+  </div>
+  <div class="divider"></div>
+  <div class="eyebrow">a little note from my heart</div>
+  <div class="letter">My baby,
 
-I know we aren't always the easiest two people. We have our arguments, our little misunderstandings, and sometimes things get so complicated that we end up not talking for days. We've even had phases when the silence felt longer than it should have — like that difficult time a few months ago.
+I know we aren't always the easiest two people. We have our arguments, our little misunderstandings, and moments when words don't come easily and the silence lasts a little longer than either of us would like. But somehow, through all those imperfect days, we keep finding our way back to each other. And that means a lot to me.
 
-But somehow, through all of it, we're still here. And that means something to me. I don't expect us to agree on everything or to have perfect days all the time. I just hope that even when things get difficult, we keep choosing to understand each other, to make things right, and to find our way back to us.
+I don't expect us to agree on everything or to have perfect days all the time. I just hope that even when things get difficult, we keep choosing to understand each other, to make things right, and to find our way back to us.
 
-I want us to have more laughter than arguments, more silly moments than silence, and more memories that we'll look back on and smile about. I want to celebrate your little wins, support your big dreams, and be someone you can count on.
+I dream of all the ordinary little things we might share someday: slow mornings, cups of chai, silly conversations over nothing, coming home to each other after long days, celebrating every little win, and building a place that feels like ours. I hope we get to make a lifetime of these simple memories, growing through every season side by side.
 
-On your birthday, I wish you all the happiness, peace, success and love you deserve. May this year bring you closer to everything your heart is hoping for. Please keep smiling, keep being you, and never forget how special you are to me.
+I want us to have more laughter than arguments, more hugs than stubborn silences, and more memories that we'll look back on and smile about. I want to cheer for your dreams, support you through the hard days, and keep discovering new reasons to be grateful for you.
 
-And no matter how many disagreements come our way, I hope we never stop being a team. Here's to us, to growing together, and to many more birthdays I get to wish you.
+On your birthday, I wish you happiness, peace, success and all the beautiful things your heart is hoping for. May this year bring you closer to your dreams. Keep smiling, keep being you, and never forget how special you are to me.
+
+Here's to growing together, choosing each other with patience, and hopefully celebrating many more birthdays side by side.
 
 I love you. Happy birthday once again, my favourite person. ♡</div>
-    <div class="sign">Always cheering for you ♡</div>
-    <div class="tiny">made with love, only for you</div>
-  </main>
+  <div class="sign">Always cheering for you ♡</div>
+  <div class="music">
+   <div class="eyebrow">a song for you</div>
+   <p>Add your own licensed instrumental audio file named <b>instrumental.mp3</b> to this folder to play it here. Music starts only when you press play.</p>
+   <audio controls preload="none"><source src="instrumental.mp3" type="audio/mpeg">Your browser does not support audio.</audio>
+  </div>
+  <div class="tiny">made with love, only for you</div>
+ </main>
 </div>
 <script>
 function unlock(){
-  const value=document.getElementById('pass').value;
-  if(value==='1101'){
-    document.getElementById('gate').style.display='none';
-    document.getElementById('birthday').style.display='flex';
-    document.getElementById('error').textContent='';
-    document.title='Happy Birthday, my baby ♡';
-    for(let i=0;i<18;i++){
-      const h=document.createElement('div');h.className='heart';h.textContent=['♡','♥','✧'][i%3];
-      h.style.left=(Math.random()*100)+'%';h.style.animationDelay=(Math.random()*7)+'s';
-      h.style.animationDuration=(6+Math.random()*5)+'s';h.style.fontSize=(13+Math.random()*18)+'px';
-      document.body.appendChild(h);
-    }
-  }else{
-    document.getElementById('error').textContent='Not quite… try that special passkey again ♡';
-    document.getElementById('pass').value='';
+ const value=document.getElementById('pass').value;
+ if(value==='1101'){
+  document.getElementById('gate').style.display='none';
+  document.getElementById('birthday').style.display='flex';
+  document.title='Happy Birthday, my baby ♡';
+  for(let i=0;i<18;i++){
+   const h=document.createElement('div');h.className='heart';h.textContent=['♡','♥','✧'][i%3];
+   h.style.left=(Math.random()*100)+'%';h.style.animationDelay=(Math.random()*7)+'s';
+   h.style.animationDuration=(6+Math.random()*5)+'s';h.style.fontSize=(13+Math.random()*18)+'px';document.body.appendChild(h);
   }
+ }else{document.getElementById('error').textContent='Not quite… try that special passkey again ♡';document.getElementById('pass').value='';}
 }
 document.getElementById('pass').addEventListener('keydown',e=>{if(e.key==='Enter')unlock()});
 </script>
-</body>
-</html>
+</body></html>
